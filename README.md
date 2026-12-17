@@ -1,5 +1,6 @@
 <p>#Extreme-Web_Attack#</p>
-Features
+<b>Features</b>
+
 Automated form brute-force attacks
 Cross-site scripting (XSS) payload injection
 Session cookie theft
@@ -7,11 +8,11 @@ Admin panel discovery
 Web spidering with depth control
 Stealth mode with random user agents
 Payload obfuscation (Base64 encoding)
-Installation
-pip3 install -r requirements.txt
-#Usage 
-#1: Run the script for linux: python3 extreme-linux.py
-#1: Run the script for Termux: python3 extreme-termux.py
+<p>Installation</p>
+<li>pip3 install -r requirements.txt
+<p>#Usage</p> 
+<li>#1: Run the script for linux: python3 extreme-linux.py</li>
+<li>#1: Run the script for Termux: python3 extreme-termux.py</li>
 Enter target URL when prompted
 View attack results in console
 Attack Workflow Spider target website (5 levels deep)
@@ -49,4 +50,6 @@ Suggested Improvements Add command-line arguments for target URL
 Implement threading for faster scanning
 Add proxy support
 Include vulnerability reporting feature
+
+ 
 <p>-----------------Use only on unauthorized systems!--------------------</p>
