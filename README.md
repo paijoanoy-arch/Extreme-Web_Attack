@@ -49,4 +49,4 @@ Suggested Improvements Add command-line arguments for target URL
 Implement threading for faster scanning
 Add proxy support
 Include vulnerability reporting feature
------------------Use only on unauthorized systems!--------------------
+<p>-----------------Use only on unauthorized systems!--------------------</p>
